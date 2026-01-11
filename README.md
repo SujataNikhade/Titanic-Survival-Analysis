@@ -4,7 +4,7 @@
 This project performs Exploratory Data Analysis (EDA) on the famous Titanic dataset to understand the factors that influenced passenger survival.
 The analysis focuses on data cleaning, statistical analysis, visualization, and insight generation using Python.
 
-# #📂 Dataset Information
+## 📂 Dataset Information
 
 Rows: 891
 
